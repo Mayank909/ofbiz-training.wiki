@@ -17,7 +17,8 @@
     }]
 }
 ```
-###Insert Query
+### Insert Query
+
 ***party***
 ~~~~sql
 Insert into Party ( Party_id, Party_Type_id, description)  values("10111", "Person", "person");
