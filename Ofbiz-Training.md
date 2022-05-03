@@ -1,9 +1,18 @@
-# Pary Table
+# Party Table
+Person table stored the person's details like first name, last name, gender, age, occupation, etc.
+Party Table is table which represent the person or organization details. 
+Party type table define the type of the party. Which type of party It may be a organization or person or any other type.
+Role table define different roles like customer, seller, investor etc.
+Role type table define the type of role, may be  organization or person.
+There are many to many relationship between party and role table, both have a intersection table called party_role between them to resolve many to many relationship by using composition primary key.
+
+
+
 
 ```json
 {
     "data" : [{
-        "paty_id" :"10111",
+        "party_id" :"10111",
         "first_name": "Mayank",
         "last_name" : "Verma",
         "nick_Name" : "Mayank",
