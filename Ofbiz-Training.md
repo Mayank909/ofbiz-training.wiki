@@ -52,4 +52,7 @@ Insert into RoleType (role_type_id, parent_type_id, Has_table, description) valu
 Insert into person ( Party_id, First_Name, Last_Name, Gender, Birth_Date,  Height , Weight, Social_Security_Number, Occupation) values("10111", "Mayank" , "Verma",  "M", "1999-12-27", "5.8", "52", "0731-234565", "Software Developer");
 ~~~~
 
+#Pary Contact Mach
+
+
 
